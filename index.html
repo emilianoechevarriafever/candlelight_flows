@@ -1,7 +1,20 @@
 <!DOCTYPE html>
 <html><head>
-<meta http-equiv="refresh" content="0;url=https://feverup.github.io/candlelight-flows/">
 <title>Redirecting...</title>
+<script>
+(function(){
+  var oldBase = '/candlelight_flows';
+  var newOrigin = 'https://feverup.github.io';
+  var newBase = '/candlelight-flows';
+  var path = window.location.pathname;
+  if (path.indexOf(oldBase) === 0) path = path.substring(oldBase.length);
+  if (!path || path === '/') path = '/';
+  window.location.replace(newOrigin + newBase + path + window.location.search + window.location.hash);
+})();
+</script>
+<noscript>
+<meta http-equiv="refresh" content="0;url=https://feverup.github.io/candlelight-flows/">
+</noscript>
 </head><body>
 <p>Redirecting to <a href="https://feverup.github.io/candlelight-flows/">feverup.github.io/candlelight-flows</a></p>
 </body></html>
